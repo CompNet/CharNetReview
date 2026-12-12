@@ -3,7 +3,7 @@ This page is related to the following article:
 V. Labatut and X. Bost, “*Extraction and Analysis of Fictional Character Networks: A Survey*,” ACM Computing Surveys 52(5):89, 2019. 
 DOI: [10.1145/3344548](http://doi.org/10.1145/3344548) – [arxiv:1907.02704](https://arxiv.org/abs/1907.02704) – ⟨[hal-02173918](https://hal.archives-ouvertes.fr/hal-02173918)⟩
 
-It aims at hosting an up-to-date list of academic articles related to the extraction and analysis of character networks from works of fiction.
+It aims at hosting an up-to-date list of academic (and mainstream) articles related to the extraction and analysis of character networks from works of fiction.
 
 If you use these resources, please cite the above article.
 ```bibtex
@@ -463,5 +463,4 @@ Please, contact me if you detect an error or an article missing from the above l
 
 Vincent Labatut <[vincent.labatut@univ-avignon.fr](mailto:vincent.labatut@univ-avignon.fr)>
 
-Alternatively, you can open an issue on the GitHub project that hosts this page: https://github.com/CompNet/CharNetReview/issues/
-
+Alternatively, you can open an [issue on the GitHub project that hosts this page](https://github.com/CompNet/CharNetReview/issues/).

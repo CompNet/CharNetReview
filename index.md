@@ -401,6 +401,7 @@ List of methods designed to extract character networks from fictional works. The
   <tr><td>Plays from the <i>DraCor</i> Project</td><td><a href="https://osf.io/76ck5/files/3zsvn">Thurn2026</a></td><td>Y</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td><td>Check literary theories</td></tr>
   <tr><td>Excerpts from 1 TV show and 2 movies</td><td><a href="http://doi.org/10.1007/s41109-025-00768-x">Toscano2026</a></td><td>Y</td><td>N</td><td>N</td><td>N</td><td>Y</td><td>Y</td><td>N</td><td>N</td><td>N</td><td>Method assessment</td></tr>
   <tr><td>Han's <i>The Sing-Song Girls of Shanghai</i></td><td><a href="http://doi.org/10.1093/llc/fqag023">Wang2026j</a></td><td>Y</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td><td>Descriptive analysis</td></tr>
+  <tr><td><i>Dream of the Red Chamber<i> & <i>Camel Xiangzi</i> Chinese novels</td><td><a href="https://arxiv.org/abs/2609.05139">Zheng2026</a></td><td>N</td><td>N</td><td>N</td><td>Y</td><td>Y</td><td>N</td><td>N</td><td>N</td><td>Y</td><td>Knowledge graph construction</td></tr>
 </table>
 
 # List of Mainstream or Instructional Pages
